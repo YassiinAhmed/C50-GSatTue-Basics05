@@ -65,7 +65,6 @@ namespace Session05Task
             Genre genre = Genre.Fiction;
             string genrestr = genre.ToString();
             Console.WriteLine(genrestr);  // Fiction 
-
             #endregion
 
 
