@@ -1,6 +1,7 @@
 ﻿using System.Drawing;
 using System.Reflection;
 using System.Runtime.InteropServices;
+using Microsoft.VisualBasic;
 
 namespace Session05Task
 {
@@ -62,9 +63,30 @@ namespace Session05Task
             #endregion
             #region Question 7
             //Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it.
-            Genre genre = Genre.Fiction;
-            string genrestr = genre.ToString();
-            Console.WriteLine(genrestr);  // Fiction 
+            //Genre genre = Genre.Fiction;
+            //string genrestr = genre.ToString();
+            //Console.WriteLine(genrestr);  // Fiction 
+            #endregion
+            #region Question 8
+            //Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and
+            //print the result.
+            //string genreText = "Science";
+            //Genre genre = (Genre)Enum.Parse(typeof(Genre), genreText);
+            //Console.WriteLine(genre); // Science
+
+            #endregion
+            #region Question 9
+            //Given string genreText = "Mystery"; (not a valid Genre value), use Enum.TryParse() to
+            //attempt the conversion.Print "Unknown genre" if it fails
+            string genreText = "Mystery";
+            if (Enum.TryParse(genreText, out Genre genre))
+            {
+                Console.WriteLine(genre);
+            }
+            else
+            {
+                Console.WriteLine("Unknown genre");
+            }
             #endregion
 
 
