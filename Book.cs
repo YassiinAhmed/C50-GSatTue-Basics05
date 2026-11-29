@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Drawing;
 using System.Text;
 
 namespace Session05Task
@@ -17,6 +18,15 @@ namespace Session05Task
         internal int copiesInStock = 5;
 
         #endregion
-        
+        #region Question 3-Field
+        //Add a public string Title; field to Book. Set it and print it from Main.
+        public string Title;
+        #endregion
+        #region Question 4-Field
+        //Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,
+        //assign it Genre.Science, and print it.
+        public Genre genre;
+
+        #endregion
     }
 }

@@ -1,5 +1,21 @@
-﻿namespace Session05Task
+﻿using System.Drawing;
+using System.Reflection;
+
+namespace Session05Task
 {
+    #region Question 4 ENUM
+    //Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,
+    //assign it Genre.Science, and print it.
+
+    enum Genre
+    {
+        Fiction,
+        NonFiction,
+        Science
+    }
+
+    #endregion
+
     internal class Program
     {
         static void Main(string[] args)
@@ -14,12 +30,23 @@
             #endregion
             #region Question 2
             //Add an internal int copiesInStock = 5; field to Book.Print it from Main.Does it compile? Why?
-            Book k = new Book();
-            Console.WriteLine(k.copiesInStock); // Yes, Because internal access modifier is accessible
-                                                // in the same project, Book.cs and Program.cs in the same project (assembly)
+            Book b = new Book();
+            //Console.WriteLine(k.copiesInStock); // Yes, Because internal access modifier is accessible
+            // in the same project, Book.cs and Program.cs in the same project (assembly)
             // Output: 5
             #endregion
+            #region Question 3
+            // Add a public string Title; field to Book. Set it and print it from Main.
+            b.Title = "C# Session 05";
+            Console.WriteLine(b.Title);
+            #endregion
+            #region Question 4
+            //Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,
+            //assign it Genre.Science, and print it.
 
-    }
+            #endregion
+
+
+        }
     }
 }
